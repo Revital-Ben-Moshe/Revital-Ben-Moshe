@@ -1,33 +1,57 @@
-# Hi, I'm Revital Ben Moshe 👋
+<p align="center"><img src="assets/banner.png" alt="Turning Business Challenges into Smart AI Solutions" width="100%"></p>
 
-**Economist & Finance Manager → building data & AI tools that save money.**
+### Hi, I'm Revital Ben Moshe 👋
 
-20+ years in finance, costing, budgeting and operational control in industry (Carmel Winery, Kad Bnei Darom, Shilav – Fox Group, and an industrial manufacturer).
-Today I combine that business experience with data, BI and AI to find where money leaks and build tools that fix it.
+**Economist and finance manager with 20+ years in industry, manufacturing, retail and wholesale companies, now building AI and data solutions for businesses.**
 
-- 📊 **Finance & data:** budgets, cash flow, costing, KPIs, BI dashboards (Power BI, Qlik Sense)
-- ⚙️ **Process optimization:** inventory, production and operations – less manual work, fewer errors
-- 🤖 **AI implementation:** agents and automations with Claude and Make, built around real business needs
+I've managed finance operations, budget control, costing, operational efficiency and information systems from the inside. Today I combine that field experience with technology: I find where time and money are lost, and I build the tool that fixes it.
 
-## Featured projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**InvenSight**](https://github.com/Revital-Ben-Moshe/invensight-dashboard) · [live demo](https://revital-ben-moshe.github.io/invensight-dashboard/) | BI dashboard for inventory & logistics: 10 KPIs, exceptions, locked-up inventory value, supplier performance | React, TypeScript, Tailwind |
-| [**Israel basket compare**](https://github.com/Revital-Ben-Moshe/israel-basket-compare) | Compares a 60-item grocery basket across 6 Israeli supermarket chains using price-transparency data | Node.js, Apify, data cleaning |
-| [**Daka LaNeshama agent**](https://github.com/Revital-Ben-Moshe/daka-laneshama-agent) | AI agent that writes, designs and publishes a daily post to Facebook & Instagram – fully automated | Make, Claude, Meta APIs |
-| [**Sifrei Halacha**](https://github.com/Revital-Ben-Moshe/sifrei-halacha) · [live site](https://revital-ben-moshe.github.io/sifrei-halacha/) | Free website of halacha books, searchable by topic, siman and se'if | JavaScript, GitHub Pages |
+**What makes the difference:** I start from the business problem, not from the technology, and every number I deliver can be traced back to its source.
 
 ---
 
+## 📂 Portfolio – case studies
+
+| # | Project | The challenge → the solution | Result / status |
+|:-:|---|---|---|
+| 01 | [**Retail & Wholesale BI Dashboard**](https://github.com/Revital-Ben-Moshe/retail-wholesale-bi-dashboard) | Heavy BI reports → a live management dashboard on ERP data, with exception detection and automatic data control | In daily use · cost per store within ±0.5% of the validated BI report |
+| 02 | [**Accounting Office – AI Process Optimization**](https://github.com/Revital-Ben-Moshe/accounting-office-ai-automation) | Documents scattered across email → AI classification, invoices by client & period, import-ready journal entries | Implemented with the client · Priority, Hashavshevet, Rivhit |
+| 03 | [**Contractor Bill of Quantities System**](https://github.com/Revital-Ben-Moshe/construction-boq-system) | Measuring hundreds of drawings by hand → quantities calculated from PDF/DWG plans, every number with a source | In use · Excel export with formulas |
+| 04 | [**Event Packages Online Store**](https://github.com/Revital-Ben-Moshe/event-packages-store) | Orders managed by hand → storefront, admin panel and a secure cloud database | [Live site](https://simcha-store.netlify.app/) |
+| 05 | [**Storage Cost Optimization**](https://github.com/Revital-Ben-Moshe/storage-cost-optimization) | An opaque warehouse invoice → billing model verified to the shekel and a daily anomaly-detection tool | **₪7,630** in billing anomalies on one invoice · **₪2,914 / month** savings identified |
+
+---
+
+## 🧭 How I work
+
+- **Business first.** Every project starts from a real business question and ends with a decision or an action
+- **Every number has a source.** Calculations are verified against the client's trusted figures
+- **AI suggests, people decide.** AI is used where it saves time, and never to invent numbers
+- **Built-in control.** Automatic checks catch problems before anyone relies on a wrong number
+
+## 🛠️ Tools I work with
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![Qlik Sense](https://img.shields.io/badge/Qlik%20Sense-009848?logo=qlik&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+![Make](https://img.shields.io/badge/Make-6D00CC?logo=make&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude%20API-D97757?logo=anthropic&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=white)
+![Priority](https://img.shields.io/badge/Priority%20ERP-0a6e8f)
+
+## 📫 Contact
+
+**Email:** revitalbm01@gmail.com · **Location:** Rehovot, Israel
+
 <div dir="rtl">
 
-### בעברית
-
-**כלכלנית ומנהלת כספים, שבונה כלי נתונים ו-AI שחוסכים כסף.**
-
-יותר מ-20 שנות ניסיון בכספים, תמחיר, תקציבים ובקרה תפעולית בתעשייה. היום אני משלבת את הניסיון העסקי עם ניתוח נתונים, BI ובינה מלאכותית – כדי למצוא איפה הכסף הולך לאיבוד ולבנות כלים שעוצרים את זה.
+**בעברית:** כלכלנית ומנהלת כספים עם יותר מ-20 שנות ניסיון בתעשייה, בייצור, בקמעונאות ובסיטונאות. היום אני בונה פתרונות AI, BI ואוטומציה לעסקים: מוצאת איפה הולכים לאיבוד זמן וכסף, ובונה את הכלי שמתקן את זה.
 
 </div>
-
-📫 Revitalbm01@gmail.com · Rehovot, Israel
