@@ -1,5 +1,9 @@
 <p align="center"><img src="assets/banner.png" alt="Turning Business Challenges into Smart AI Solutions" width="100%"></p>
 
+<p align="center"><b>Business Automation | AI | BI | Financial Control</b></p>
+
+<p align="center" dir="rtl">כלכלנית ומנהלת כספים עם ניסיון של 20+ שנה בתעשייה, משלבת חשיבה עסקית, נתונים וטכנולוגיית AI לפיתוח פתרונות חכמים, בקרה בזמן אמת וייעול תהליכים עסקיים.</p>
+
 <p align="center"><a href="#-עברית">🇮🇱 עברית</a> · <a href="#-english">🇬🇧 English</a></p>
 
 ---
