@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Turning Business Challenges into Smart AI Solutions" width="100%"></p>
+<p align="center"><img src="assets/banner-he.webp" alt="לנצח עם AI: בניית אתרים ומערכות, דשבורדים וניהול ביצועים, אופטימיזציית מלאי ואחסון, ייעול תהליכים במשרד רואי חשבון" width="100%"></p>
 
 <p align="center"><b>Business Automation | AI | BI | Financial Control</b></p>
 
