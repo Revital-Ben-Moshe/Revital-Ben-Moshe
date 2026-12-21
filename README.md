@@ -14,17 +14,17 @@
 
 ### היי, אני רויטל בן משה 👋
 
-**כלכלנית ומנהלת כספים עם יותר מ-20 שנות ניסיון בתעשייה, בייצור, בקמעונאות ובסיטונאות. היום אני בונה פתרונות AI ונתונים לעסקים.**
+**כלכלנית ומנהלת כספים עם יותר מ-20 שנות ניסיון בתעשייה, בייצור, בקמעונאות ובסיטונאות. כיום אני מתמחה בבניית פתרונות AI, BI ואוטומציה עסקית.**
 
-ניהלתי מבפנים כספים, בקרה תקציבית, תמחיר, התייעלות תפעולית ומערכות מידע. היום אני משלבת את הניסיון הזה עם טכנולוגיה: מוצאת איפה הולכים לאיבוד זמן וכסף, ובונה את הכלי שמתקן את זה.
+לאורך הקריירה ניהלתי מערכי כספים ובקרה, תמחיר, תהליכי התייעלות ומערכות מידע. היום אני משלבת את הניסיון העסקי והפיננסי הזה עם טכנולוגיה, כדי לזהות הזדמנויות לחיסכון, לשפר תהליכים ולהפוך נתונים לכלים שעוזרים לקבל החלטות טובות יותר.
 
-**מה שעושה את ההבדל:** אני מתחילה מהבעיה העסקית ולא מהטכנולוגיה, וכל מספר שאני מספקת אפשר לעקוב עד המקור שלו.
+**היתרון שלי:** אני מתחילה מהבעיה העסקית ולא מהטכנולוגיה. אני מבינה את המספרים, מזהה איפה העסק מאבד זמן וכסף, ובונה את הפתרון שמטפל בזה.
 
 ### 📂 תיק עבודות
 
 | # | פרויקט | האתגר ← הפתרון | תוצאה / סטטוס |
 |:-:|---|---|---|
-| 01 | [**דשבורד ניהולי לרשת קמעונאות וסיטונאות**](https://github.com/Revital-Ben-Moshe/retail-wholesale-bi-dashboard) | דוחות BI כבדים ← דשבורד ניהולי חי על נתוני ה-ERP, עם זיהוי חריגות ובקרת נתונים אוטומטית | בשימוש יומיומי · עלות לכל סניף בטווח ±0.5% מדוח ה-BI המאושר · [דמו חי](https://revital-ben-moshe.github.io/retail-wholesale-bi-dashboard/demo/) |
+| 01 | [**דשבורד ניהולי לרשת קמעונאות וסיטונאות**](https://github.com/Revital-Ben-Moshe/retail-wholesale-bi-dashboard) | דוחות BI כבדים ← דשבורד ניהולי חי על נתוני ה-ERP, עם זיהוי חריגות ובקרת נתונים אוטומטית | בשימוש יומיומי · מתעדכן כל 15 דקות · החריגות עולות מעצמן · [דמו חי](https://revital-ben-moshe.github.io/retail-wholesale-bi-dashboard/demo/) |
 | 02 | [**משרד רואי חשבון: ייעול תהליכים ב-AI**](https://github.com/Revital-Ben-Moshe/accounting-office-ai-automation) | מסמכים מפוזרים במייל ← מיון ב-AI, חשבוניות לפי לקוח ותקופה, פקודות יומן מוכנות לקליטה | הוטמע עם הלקוח · פריוריטי, חשבשבת, רווחית · [סרטון](https://revital-ben-moshe.github.io/accounting-office-ai-automation/demo/) |
 | 03 | [**מערכת כתבי כמויות לקבלן**](https://github.com/Revital-Ben-Moshe/construction-boq-system) | מדידה ידנית של מאות תוכניות ← כמויות מחושבות מתוכניות PDF/DWG, כל מספר עם מקור | בשימוש · יצוא לאקסל עם נוסחאות |
 | 04 | [**חנות אונליין לחבילות אירועים**](https://github.com/Revital-Ben-Moshe/event-packages-store) | הזמנות שנוהלו ידנית ← חנות אונליין, ממשק ניהול, בסיס נתונים בענן ואוטומציה לשיווק | [האתר באוויר](https://simcha-store.netlify.app/) |
@@ -34,10 +34,10 @@
 
 ### 🧭 איך אני עובדת
 
-- **קודם העסק.** כל פרויקט מתחיל משאלה עסקית אמיתית ונגמר בהחלטה או בפעולה
-- **לכל מספר יש מקור.** החישובים נבדקים מול המספרים שהלקוח כבר סומך עליהם
-- **ה-AI מציע, האדם מחליט.** משתמשת ב-AI איפה שהוא חוסך זמן, ואף פעם לא כדי להמציא מספרים
-- **בקרה מובנית.** בדיקות אוטומטיות תופסות בעיות לפני שמישהו מסתמך על מספר שגוי
+- **קודם העסק.** כל פתרון מתחיל מצורך עסקי אמיתי
+- **נתונים שאפשר לסמוך עליהם.** כל מספר ניתן לאימות מול מקור הנתונים
+- **AI עם בקרה אנושית.** הטכנולוגיה מייעלת את העבודה, והאדם נשאר בשליטה
+- **תוצאה עסקית.** המטרה היא חיסכון, התייעלות וקבלת החלטות טובה יותר
 
 ### 📫 יצירת קשר
 
@@ -61,7 +61,7 @@ I've managed finance operations, budget control, costing, operational efficiency
 
 | # | Project | The challenge → the solution | Result / status |
 |:-:|---|---|---|
-| 01 | [**Retail & Wholesale BI Dashboard**](https://github.com/Revital-Ben-Moshe/retail-wholesale-bi-dashboard) | Heavy BI reports → a live management dashboard on ERP data, with exception detection and automatic data control | In daily use · cost per store within ±0.5% of the validated BI report · [Live demo](https://revital-ben-moshe.github.io/retail-wholesale-bi-dashboard/demo/) |
+| 01 | [**Retail & Wholesale BI Dashboard**](https://github.com/Revital-Ben-Moshe/retail-wholesale-bi-dashboard) | Heavy BI reports → a live management dashboard on ERP data, with exception detection and automatic data control | In daily use · updates every 15 minutes · exceptions surface on their own · [Live demo](https://revital-ben-moshe.github.io/retail-wholesale-bi-dashboard/demo/) |
 | 02 | [**Accounting Office – AI Process Optimization**](https://github.com/Revital-Ben-Moshe/accounting-office-ai-automation) | Documents scattered across email → AI classification, invoices by client & period, import-ready journal entries | Implemented with the client · Priority, Hashavshevet, Rivhit · [Video](https://revital-ben-moshe.github.io/accounting-office-ai-automation/demo/) |
 | 03 | [**Contractor Bill of Quantities System**](https://github.com/Revital-Ben-Moshe/construction-boq-system) | Measuring hundreds of drawings by hand → quantities calculated from PDF/DWG plans, every number with a source | In use · Excel export with formulas |
 | 04 | [**Event Packages Online Store**](https://github.com/Revital-Ben-Moshe/event-packages-store) | Orders managed by hand → online store, admin panel, cloud database and marketing automation from post design to Instagram and Facebook | [Live site](https://simcha-store.netlify.app/) |
