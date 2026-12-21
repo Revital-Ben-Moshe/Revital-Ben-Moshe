@@ -19,6 +19,8 @@ I've managed finance operations, budget control, costing, operational efficiency
 | 03 | [**Contractor Bill of Quantities System**](https://github.com/Revital-Ben-Moshe/construction-boq-system) | Measuring hundreds of drawings by hand → quantities calculated from PDF/DWG plans, every number with a source | In use · Excel export with formulas |
 | 04 | [**Event Packages Online Store**](https://github.com/Revital-Ben-Moshe/event-packages-store) | Orders managed by hand → online store, admin panel, cloud database and marketing automation from post design to Instagram and Facebook | [Live site](https://simcha-store.netlify.app/) |
 | 05 | [**Storage Cost Optimization**](https://github.com/Revital-Ben-Moshe/storage-cost-optimization) | An opaque warehouse invoice → billing model verified to the shekel and a daily anomaly-detection tool | **₪7,630** in billing anomalies on one invoice · **₪2,914 / month** savings identified · [Live demo](https://revital-ben-moshe.github.io/storage-cost-optimization/demo/) |
+| 06 | [**WhatsApp AI Assistant**](https://github.com/Revital-Ben-Moshe/whatsapp-ai-assistant) | Prospects waiting for answers → an AI assistant on WhatsApp that answers 24/7, shows matching case studies, collects leads and hands off to a person | Built & tested (11 automated tests) · connecting to WhatsApp now |
+| 07 | [**Marketing Automation – Instagram & Facebook**](https://github.com/Revital-Ben-Moshe/event-packages-store#marketing-automation-from-post-design-to-instagram-and-facebook) | A business with no social media presence → one flow from post design in the brand's style, through a Hebrew caption and owner approval, to scheduled publishing on Instagram and Facebook | Workflow built · launching with the business's new accounts |
 
 ---
 
