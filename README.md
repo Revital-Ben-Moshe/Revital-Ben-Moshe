@@ -1,5 +1,50 @@
 <p align="center"><img src="assets/banner.png" alt="Turning Business Challenges into Smart AI Solutions" width="100%"></p>
 
+<p align="center"><a href="#-עברית">🇮🇱 עברית</a> · <a href="#-english">🇬🇧 English</a></p>
+
+---
+
+<div dir="rtl">
+
+## 🇮🇱 עברית
+
+### היי, אני רויטל בן משה 👋
+
+**כלכלנית ומנהלת כספים עם יותר מ-20 שנות ניסיון בתעשייה, בייצור, בקמעונאות ובסיטונאות. היום אני בונה פתרונות AI ונתונים לעסקים.**
+
+ניהלתי מבפנים כספים, בקרה תקציבית, תמחיר, התייעלות תפעולית ומערכות מידע. היום אני משלבת את הניסיון הזה עם טכנולוגיה: מוצאת איפה הולכים לאיבוד זמן וכסף, ובונה את הכלי שמתקן את זה.
+
+**מה שעושה את ההבדל:** אני מתחילה מהבעיה העסקית ולא מהטכנולוגיה, וכל מספר שאני מספקת אפשר לעקוב עד המקור שלו.
+
+### 📂 תיק עבודות
+
+| # | פרויקט | האתגר ← הפתרון | תוצאה / סטטוס |
+|:-:|---|---|---|
+| 01 | [**דשבורד ניהולי לרשת קמעונאות וסיטונאות**](https://github.com/Revital-Ben-Moshe/retail-wholesale-bi-dashboard) | דוחות BI כבדים ← דשבורד ניהולי חי על נתוני ה-ERP, עם זיהוי חריגות ובקרת נתונים אוטומטית | בשימוש יומיומי · עלות לכל סניף בטווח ±0.5% מדוח ה-BI המאושר · [דמו חי](https://revital-ben-moshe.github.io/retail-wholesale-bi-dashboard/demo/) |
+| 02 | [**משרד רואי חשבון: ייעול תהליכים ב-AI**](https://github.com/Revital-Ben-Moshe/accounting-office-ai-automation) | מסמכים מפוזרים במייל ← מיון ב-AI, חשבוניות לפי לקוח ותקופה, פקודות יומן מוכנות לקליטה | הוטמע עם הלקוח · פריוריטי, חשבשבת, רווחית · [סרטון](https://revital-ben-moshe.github.io/accounting-office-ai-automation/demo/) |
+| 03 | [**מערכת כתבי כמויות לקבלן**](https://github.com/Revital-Ben-Moshe/construction-boq-system) | מדידה ידנית של מאות תוכניות ← כמויות מחושבות מתוכניות PDF/DWG, כל מספר עם מקור | בשימוש · יצוא לאקסל עם נוסחאות |
+| 04 | [**חנות אונליין לחבילות אירועים**](https://github.com/Revital-Ben-Moshe/event-packages-store) | הזמנות שנוהלו ידנית ← חנות אונליין, ממשק ניהול, בסיס נתונים בענן ואוטומציה לשיווק | [האתר באוויר](https://simcha-store.netlify.app/) |
+| 05 | [**חיסכון בעלויות אחסון**](https://github.com/Revital-Ben-Moshe/storage-cost-optimization) | חשבונית מחסן לא שקופה ← מודל חיוב מאומת עד השקל וכלי יומי לזיהוי חריגות | **כ-₪200 אלף בשנה** פוטנציאל חיסכון (כ-40% מעלות האחסון) · **₪7,630** חריגות בחשבונית אחת · [דמו חי](https://revital-ben-moshe.github.io/storage-cost-optimization/demo/) |
+| 06 | [**עוזר AI בוואטסאפ**](https://github.com/Revital-Ben-Moshe/whatsapp-ai-assistant) | פונים שמחכים לתשובה ← עוזר AI שעונה 24/7, מראה פרויקטים מתאימים, אוסף פניות ומעביר לאדם | נבנה ונבדק (11 בדיקות אוטומטיות) · בשלב חיבור לוואטסאפ |
+| 07 | [**אוטומציה לשיווק באינסטגרם ובפייסבוק**](https://github.com/Revital-Ben-Moshe/event-packages-store#marketing-automation-from-post-design-to-instagram-and-facebook) | עסק בלי נוכחות ברשתות ← זרימה אחת מעיצוב פוסט בשפת המותג, דרך כיתוב בעברית ואישור, ועד פרסום מתוזמן | התהליך בנוי · יוצא לדרך עם החשבונות החדשים של העסק |
+
+### 🧭 איך אני עובדת
+
+- **קודם העסק.** כל פרויקט מתחיל משאלה עסקית אמיתית ונגמר בהחלטה או בפעולה
+- **לכל מספר יש מקור.** החישובים נבדקים מול המספרים שהלקוח כבר סומך עליהם
+- **ה-AI מציע, האדם מחליט.** משתמשת ב-AI איפה שהוא חוסך זמן, ואף פעם לא כדי להמציא מספרים
+- **בקרה מובנית.** בדיקות אוטומטיות תופסות בעיות לפני שמישהו מסתמך על מספר שגוי
+
+### 📫 יצירת קשר
+
+**מייל:** revitalbm01@gmail.com · **מיקום:** רחובות
+
+</div>
+
+---
+
+## 🇬🇧 English
+
 ### Hi, I'm Revital Ben Moshe 👋
 
 **Economist and finance manager with 20+ years in industry, manufacturing, retail and wholesale companies, now building AI and data solutions for businesses.**
@@ -8,29 +53,7 @@ I've managed finance operations, budget control, costing, operational efficiency
 
 **What makes the difference:** I start from the business problem, not from the technology, and every number I deliver can be traced back to its source.
 
-<div dir="rtl">
-
-### 🇮🇱 בעברית
-
-**כלכלנית ומנהלת כספים עם יותר מ-20 שנות ניסיון בתעשייה, בייצור, בקמעונאות ובסיטונאות. היום אני בונה פתרונות AI, BI ואוטומציה לעסקים.**
-
-אני מוצאת איפה הולכים לאיבוד זמן וכסף, ובונה את הכלי שמתקן את זה. מתחילה מהבעיה העסקית, ולא מהטכנולוגיה, וכל מספר שאני מספקת אפשר לעקוב עד המקור שלו.
-
-| # | פרויקט | מה נעשה |
-|:-:|---|---|
-| 01 | דשבורד ניהולי לרשת קמעונאות | תמונת מצב חיה על נתוני ה-ERP, זיהוי חריגות, ±0.5% מדוח ה-BI המאושר |
-| 02 | אוטומציה למשרד רואי חשבון | מסמכים מהמייל ממוינים ב-AI ופקודות יומן מוכנות לקליטה |
-| 03 | מערכת כתבי כמויות לקבלן | חישוב כמויות מתוכניות PDF/DWG, כל מספר עם מקור |
-| 04 | חנות אונליין לחבילות אירועים | חנות, ממשק ניהול ואוטומציה לשיווק מעיצוב הפוסט ועד אינסטגרם ופייסבוק |
-| 05 | חיסכון בעלויות אחסון | בדיקת חשבונית מחסן עד השקל: פוטנציאל חיסכון של כ-₪200 אלף בשנה (כ-40% מעלות האחסון), ו-₪7,630 חריגות בחשבונית אחת |
-| 06 | עוזר AI בוואטסאפ | מענה ללקוחות 24/7, הצגת פרויקטים מתאימים ואיסוף פניות |
-| 07 | אוטומציה לשיווק ברשתות | זרימה אחת מעיצוב פוסט, דרך אישור ועד פרסום מתוזמן |
-
-</div>
-
----
-
-## 📂 Portfolio – case studies
+### 📂 Portfolio – case studies
 
 | # | Project | The challenge → the solution | Result / status |
 |:-:|---|---|---|
@@ -42,16 +65,20 @@ I've managed finance operations, budget control, costing, operational efficiency
 | 06 | [**WhatsApp AI Assistant**](https://github.com/Revital-Ben-Moshe/whatsapp-ai-assistant) | Prospects waiting for answers → an AI assistant on WhatsApp that answers 24/7, shows matching case studies, collects leads and hands off to a person | Built & tested (11 automated tests) · connecting to WhatsApp now |
 | 07 | [**Marketing Automation – Instagram & Facebook**](https://github.com/Revital-Ben-Moshe/event-packages-store#marketing-automation-from-post-design-to-instagram-and-facebook) | A business with no social media presence → one flow from post design in the brand's style, through a Hebrew caption and owner approval, to scheduled publishing on Instagram and Facebook | Workflow built · launching with the business's new accounts |
 
----
-
-## 🧭 How I work
+### 🧭 How I work
 
 - **Business first.** Every project starts from a real business question and ends with a decision or an action
 - **Every number has a source.** Calculations are verified against the client's trusted figures
 - **AI suggests, people decide.** AI is used where it saves time, and never to invent numbers
 - **Built-in control.** Automatic checks catch problems before anyone relies on a wrong number
 
-## 🛠️ Tools I work with
+### 📫 Contact
+
+**Email:** revitalbm01@gmail.com · **Location:** Rehovot, Israel
+
+---
+
+## 🛠️ כלים · Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
@@ -67,13 +94,3 @@ I've managed finance operations, budget control, costing, operational efficiency
 ![Claude](https://img.shields.io/badge/Claude%20API-D97757?logo=anthropic&logoColor=white)
 ![SAP](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=white)
 ![Priority](https://img.shields.io/badge/Priority%20ERP-0a6e8f)
-
-## 📫 Contact
-
-**Email:** revitalbm01@gmail.com · **Location:** Rehovot, Israel
-
-<div dir="rtl">
-
-**בעברית:** כלכלנית ומנהלת כספים עם יותר מ-20 שנות ניסיון בתעשייה, בייצור, בקמעונאות ובסיטונאות. היום אני בונה פתרונות AI, BI ואוטומציה לעסקים: מוצאת איפה הולכים לאיבוד זמן וכסף, ובונה את הכלי שמתקן את זה.
-
-</div>
